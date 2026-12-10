@@ -48,4 +48,7 @@
   <project name="V-Sekai-fire/CoACD" path="adapters/third-party/coacd"/>
   <project name="V-Sekai-fire/interactor-muscle-drive" path="application/muscle-drive"/>
   <project name="CDT" path="adapters/third-party/coacd/3rd/cdt" remote="artem-ogre" revision="cf4df316fb8902724dc67b978ff0a89f72d2aa1d"/>
+  <project name="V-Sekai-fire/interactor-persona-frontier" path="3-interactor/persona-frontier" revision="main"/>
+  <project name="V-Sekai-fire/interactor-charuco-viewer" path="3-interactor/charuco-viewer" revision="main"/>
+  <project name="V-Sekai-fire/interactor-charuco-clip" path="3-interactor/charuco-clip" revision="main"/>
 </manifest>

@@ -8,7 +8,7 @@ Google `repo` manifests for the fabric stack. Each variant checks out a differen
 | Mac | `mac.xml` | backend, the win64 Mac host harness |
 | container | `container.xml` | backend, runtime (the bootc host repo joins once it is renamed) |
 
-    repo init -u https://github.com/V-Sekai-fire/contract-manifest-fabric -m container.xml
+    repo init --current-branch main -u https://github.com/V-Sekai-fire/contract-manifest-fabric -m container.xml
     repo sync
 
 Rows follow branches (`main`), not SHA pins.

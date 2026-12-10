@@ -41,5 +41,4 @@
   <project name="V-Sekai-fire/interactor-lean-guest" path="3-interactor/lean-guest" revision="main"/>
   <project name="V-Sekai-fire/rfds" path="2-contract/rfds" revision="main"/>
   <project name="V-Sekai-fire/mmo-server-challenge" path="7-service/mmo-server-challenge" revision="main"/>
-  <project name="V-Sekai-fire/garrison-sandbox-fire" path="7-service/mmo-server-challenge/submissions/garrison-sandbox-fire" revision="main"/>
 </manifest>

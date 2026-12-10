@@ -2,6 +2,7 @@
 <manifest>
   <include name="base.xml"/>
   <remote name="artem-ogre" fetch="https://github.com/artem-ogre" revision="main"/>
+  <remote name="sinew-mocap" fetch="https://github.com/sinew-mocap"/>
   <project name="V-Sekai-fire/service-fabric-runtime" path="7-service/fabric-runtime" revision="main"/>
   <project name="V-Sekai-fire/repository-riscv64-sysroot" path="5-repository/riscv64-sysroot" revision="main"/>
   <project name="V-Sekai-fire/contract-guest-runtime" path="2-contract/guest-runtime" revision="main"/>
@@ -41,4 +42,10 @@
   <project name="V-Sekai-fire/interactor-lean-guest" path="3-interactor/lean-guest" revision="main"/>
   <project name="V-Sekai-fire/rfds" path="2-contract/rfds" revision="main"/>
   <project name="V-Sekai-fire/mmo-server-challenge" path="7-service/mmo-server-challenge" revision="main"/>
+  <project name="solve" path="adapters/third-party/solve" remote="sinew-mocap"/>
+  <project name="V-Sekai-fire/interactor-cloth-fit-guest" path="application/cloth-fit-guest"/>
+  <project name="V-Sekai-fire/entities-godot-sandbox-robust-weight-transfer" path="domain/robust-weight-transfer"/>
+  <project name="V-Sekai-fire/CoACD" path="adapters/third-party/coacd"/>
+  <project name="V-Sekai-fire/interactor-muscle-drive" path="application/muscle-drive"/>
+  <project name="CDT" path="adapters/third-party/coacd/3rd/cdt" remote="artem-ogre" revision="cf4df316fb8902724dc67b978ff0a89f72d2aa1d"/>
 </manifest>

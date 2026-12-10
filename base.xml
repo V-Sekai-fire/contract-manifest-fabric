@@ -3,6 +3,7 @@
   <remote name="origin" fetch=".."/>
   <default remote="origin" revision="main" sync-j="4"/>
   <project name="V-Sekai-fire/contract-zone-backend" path="2-contract/zone-backend" revision="main"/>
-  <project name="V-Sekai-fire/entities-godot" path="4-entities/godot" revision="dev/flake-engine"/>
-  <project name="V-Sekai-fire/entities-assembly" path="4-entities/assembly"  revision="main"/>
+  <project name="V-Sekai-fire/entities-zone" path="4-entities/zone" revision="f5a9c6540c270665d54540073888d5009f826b07"/>
+  <project name="V-Sekai-fire/entities-godot" path="4-entities/godot" revision="main"/>
+  <project name="V-Sekai-fire/entities-assembly" path="4-entities/assembly" revision="main"/>
 </manifest>

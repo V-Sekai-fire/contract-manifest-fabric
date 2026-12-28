@@ -5,9 +5,9 @@
   <remote name="sinew-mocap" fetch="https://github.com/sinew-mocap"/>
   <project name="V-Sekai-fire/service-fabric-runtime" path="7-service/fabric-runtime" revision="main"/>
   <project name="V-Sekai-fire/repository-riscv64-sysroot" path="5-repository/riscv64-sysroot" revision="main"/>
-  <project name="V-Sekai-fire/contract-guest-runtime" path="2-contract/guest-runtime" revision="main"/>
+  <project name="V-Sekai-fire/contract-runtime-guest" path="2-contract/guest-runtime" revision="main"/>
   <project name="V-Sekai-fire/contract-ggml-rd" path="2-contract/ggml-rd" revision="main"/>
-  <project name="V-Sekai-fire/contract-guest-common" path="2-contract/guest-common" revision="main"/>
+  <project name="V-Sekai-fire/contract-common-guest" path="2-contract/guest-common" revision="main"/>
   <project name="V-Sekai-fire/contract-spatial-oracle" path="2-contract/spatial-oracle" revision="main"/>
   <project name="V-Sekai-fire/contract-witness-mojo" path="2-contract/witness-mojo" revision="main"/>
   <project name="V-Sekai/entities-model-explorer" path="4-entities/model-explorer" revision="main"/>

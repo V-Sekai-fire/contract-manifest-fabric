@@ -4,8 +4,8 @@
   <project name="V-Sekai-fire/transport-meshing-pen" path="1-transport/meshing-pen"/>
   <project name="V-Sekai-fire/ggml" path="2-contract/ggml"/>
   <project name="V-Sekai-fire/contract-ggml-rd" path="2-contract/ggml-rd"/>
-  <project name="V-Sekai-fire/contract-guest-common" path="2-contract/guest-common"/>
-  <project name="V-Sekai-fire/contract-guest-runtime" path="2-contract/guest-runtime"/>
+  <project name="V-Sekai-fire/contract-common-guest" path="2-contract/guest-common"/>
+  <project name="V-Sekai-fire/contract-runtime-guest" path="2-contract/guest-runtime"/>
   <project name="V-Sekai-fire/contract-lean-slang" path="2-contract/lean-slang"/>
   <project name="V-Sekai-fire/cloth-fit" path="3-interactor/cloth-fit"/>
   <project name="V-Sekai-fire/interactor-curvenet" path="3-interactor/curvenet"/>
